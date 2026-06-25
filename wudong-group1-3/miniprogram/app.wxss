@@ -1,0 +1,12 @@
+page {
+  background: #f7f1e8;
+  color: #2a2116;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+}
+
+.card {
+  background: #fffdf8;
+  border-radius: 24rpx;
+  padding: 24rpx;
+  box-shadow: 0 12rpx 32rpx rgba(88, 53, 23, 0.08);
+}

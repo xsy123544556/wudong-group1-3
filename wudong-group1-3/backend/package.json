@@ -1,0 +1,29 @@
+{
+  "name": "wudong-group1-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_ENV=local midway-bin dev --ts",
+    "build": "midway-bin build -c",
+    "start": "node bootstrap.js"
+  },
+  "dependencies": {
+    "@midwayjs/bootstrap": "^3.18.0",
+    "@midwayjs/core": "^3.18.0",
+    "@midwayjs/decorator": "^3.18.0",
+    "@midwayjs/jwt": "^3.18.0",
+    "@midwayjs/koa": "^3.18.0",
+    "@midwayjs/typeorm": "^3.18.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "mysql2": "^3.11.0",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "@midwayjs/cli": "^1.4.0",
+    "@types/node": "^22.10.2",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.6.3"
+  }
+}

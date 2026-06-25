@@ -1,0 +1,20 @@
+.page {
+  padding: 24rpx;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.title {
+  font-size: 34rpx;
+  font-weight: 600;
+}
+
+input {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 18rpx;
+}

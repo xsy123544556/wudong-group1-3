@@ -1,0 +1,11 @@
+<view class="page" wx:if="{{detail}}">
+  <image class="hero" mode="aspectFill" src="{{detail.coverImage}}" />
+  <view class="card content">
+    <view class="title">{{detail.name}}</view>
+    <view class="price">￥{{detail.basePrice}}</view>
+    <view class="block">简介：{{detail.summary}}</view>
+    <view class="block">工艺介绍：{{detail.craftIntro}}</view>
+    <view class="block">传承人信息：{{detail.inheritorInfo}}</view>
+    <button type="warn" bindtap="toAction">立即收藏/下单</button>
+  </view>
+</view>

@@ -1,0 +1,31 @@
+.page {
+  padding: 24rpx;
+}
+
+.hero {
+  width: 100%;
+  height: 420rpx;
+  border-radius: 24rpx;
+  margin-bottom: 24rpx;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.title {
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.price {
+  color: #9a3412;
+  font-size: 34rpx;
+}
+
+.block {
+  line-height: 1.8;
+  color: #5b4a3a;
+}

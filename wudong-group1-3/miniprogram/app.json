@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/list/index",
+    "pages/detail/index",
+    "pages/action/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "乌东文旅非遗商品",
+    "navigationBarBackgroundColor": "#9a3412",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f7f1e8"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

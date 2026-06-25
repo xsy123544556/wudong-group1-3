@@ -1,0 +1,15 @@
+{
+  "description": "乌东文旅第1组非遗商品小程序",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false
+  },
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "wudong-group1-miniprogram"
+}

@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="card form">
+    <view class="title">核心用户操作：收藏商品</view>
+    <input placeholder="收货地址占位字段" bindinput="onAddressInput" value="{{address}}" />
+    <input type="number" placeholder="购买数量" bindinput="onQuantityChange" value="{{quantity}}" />
+    <button type="warn" bindtap="submitAction">提交操作</button>
+  </view>
+</view>
